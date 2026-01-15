@@ -1,0 +1,26 @@
+{
+  "train": {
+    "total_samples": 8805,
+    "samples_with_fovea": 2059,
+    "samples_with_lesion": 2013,
+    "samples_with_no_boxes": 5406,
+    "total_fovea_boxes": 2059,
+    "total_lesion_boxes": 3069
+  },
+  "val": {
+    "total_samples": 1877,
+    "samples_with_fovea": 447,
+    "samples_with_lesion": 358,
+    "samples_with_no_boxes": 1201,
+    "total_fovea_boxes": 447,
+    "total_lesion_boxes": 459
+  },
+  "test": {
+    "total_samples": 1941,
+    "samples_with_fovea": 448,
+    "samples_with_lesion": 468,
+    "samples_with_no_boxes": 1169,
+    "total_fovea_boxes": 448,
+    "total_lesion_boxes": 667
+  }
+}

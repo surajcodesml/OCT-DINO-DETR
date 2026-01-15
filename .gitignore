@@ -1,0 +1,81 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data files (large)
+data/images/
+data/coco/*.json
+data/*.pkl
+data/*.h5
+data/*.hdf5
+*.pkl
+*.pth
+*.pt
+*.ckpt
+
+# Pickle data
+/home/suraj/Data/Nemours/pickle/
+
+# Training outputs
+work_dirs/
+logs/*.out
+logs/*.err
+results/
+outputs/
+checkpoints/
+*.log
+
+# Visualizations
+*.png
+*.jpg
+*.jpeg
+*.gif
+!figs/*.png
+!docs/*.png
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+.pytest_cache/
+
+# MMDetection specific
+.mim/
+
+# Slurm
+slurm-*.out
+*.slurm.out
+
+# Keep directory structure
+!data/.gitkeep
+!logs/.gitkeep
+!results/.gitkeep
+!work_dirs/.gitkeep
