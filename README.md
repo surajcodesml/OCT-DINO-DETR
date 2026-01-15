@@ -18,6 +18,14 @@ Object detection pipeline for fovea and lesion detection in OCT B-scan images us
 - **Val**: 1,877 images (447 fovea, 459 lesion annotations)
 - **Test**: 1,941 images (448 fovea, 667 lesion annotations)
 - **Format**: COCO JSON + PNG images
+- **Source**: `/home/skumar/Git/RCNN-OCT/pickle` (on server)
+
+### Data Conversion
+
+If you need to regenerate the COCO dataset:
+```bash
+bash scripts/convert_data.sh /home/skumar/Git/RCNN-OCT/pickle
+```
 
 ## Quick Start (A100 Server)
 

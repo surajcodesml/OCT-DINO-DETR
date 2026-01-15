@@ -41,9 +41,6 @@ data/*.hdf5
 *.pt
 *.ckpt
 
-# Pickle data
-/home/suraj/Data/Nemours/pickle/
-
 # Training outputs
 work_dirs/
 logs/*.out

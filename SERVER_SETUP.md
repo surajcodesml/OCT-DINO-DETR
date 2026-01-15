@@ -72,9 +72,13 @@ data/
     └── test/
 ```
 
-If not, run the conversion script:
+If not, convert the pickle data:
 ```bash
-python tools/pkl_to_coco.py --pkl_dir /path/to/pickle --output_dir data
+# Convert from server pickle location
+bash scripts/convert_data.sh /home/skumar/Git/RCNN-OCT/pickle
+
+# Or specify custom path
+bash scripts/convert_data.sh /path/to/pickle
 ```
 
 ## Training
